@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Fredoka+One&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(120deg, #4facfe, #00f2fe);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 0;
+    color: #fff;
+}
+
+h1{
+    font-family: 'Fredoka One', cursive;
+    font-size: 3rem;
+    text-shadow: 3px 3px 8px rgba(0,0,0,0.4);
+    margin-bottom: 40px;
+}
+
+
+.pokemon-list{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap; 
+}
+
+
+.pokemon{
+    background: #48beec;
+    border-radius: 18px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+    padding: 20px;
+    width: 220px;
+    text-align: center;
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+
+.pokemon2{
+    background-color: #ff5c5c;
+}
+
+
+.pokemon3{
+    background-color: #3dd6ff;
+}
+
+.pokemon img{
+    width: 140px;
+    height: 140px;
+    image-rendering: pixelated;
+    margin-bottom: 10px;
+}
+
+.pokemon p{
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+
+.btn-saber-mais{
+    display: inline-block;
+    margin-top: 10px;
+    background-color: #fff;
+    padding: 8px 18px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 600;
+    color: #333;
+    transition: background .2s;
+}
+
+.btn-saber-mais:hover{
+    background: #f1f1f1;
+}
+
+
+.pokemon:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+}
